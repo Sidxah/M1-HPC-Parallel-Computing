@@ -1,0 +1,29 @@
+# Build artefacts
+*.o
+*.dSYM/
+
+# Compiled binaries (every Makefile produces one named after the source)
+mpi/01-ring-token-passing/ring
+mpi/02-wallis-product-reduction/wallis_seq
+mpi/02-wallis-product-reduction/wallis_mpi
+mpi/03-monte-carlo-pi-reduction/monte_carlo_seq
+mpi/03-monte-carlo-pi-reduction/monte_carlo_mpi
+mpi/04-matrix-add-derived-datatypes/mat_add_seq
+mpi/04-matrix-add-derived-datatypes/mat_add_horizontal
+mpi/04-matrix-add-derived-datatypes/mat_add_vertical
+mpi/05-pingpong-send-modes/ping_pong_standard
+mpi/05-pingpong-send-modes/ping_pong_synchronous
+mpi/05-pingpong-send-modes/ping_pong_buffered
+mpi/05-pingpong-send-modes/ping_pong_nonblocking
+mpi/06-cartesian-3d-topology/cartesian3d
+mpi/07-poisson-2d-stencil/poisson
+
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Output files from the Poisson solver
+mpi/07-poisson-2d-stencil/u_*.dat
